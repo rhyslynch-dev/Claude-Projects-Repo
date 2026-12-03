@@ -50,7 +50,7 @@ const PORT = process.env.PORT || 3000;
 // with the raw id instead of the person's name.
 const MEMBERS = [
   { id: 'rhys',     name: 'Rhys Lynch',        initials: 'RL', color: '#4F86C6', photo: '/images/Rhys.png'   },
-  { id: 'nate',     name: 'Nathaniel Smithen', initials: 'NS', color: '#E07BB5', photo: '/images/Nate.png'   },
+  { id: 'nate',     name: 'Nathaniel Smithen', initials: 'NS', color: '#E07BB5', photo: '/images/Nate.png',   active: false },
   { id: 'david',    name: 'David Rossiter',    initials: 'DR', color: '#9B59B6', photo: '/images/David.png'  },
   { id: 'rowena',   name: 'Rowena Ramsay',     initials: 'RR', color: '#E67E22', photo: '/images/Row.png',    active: false },
   { id: 'arslan',   name: 'Arslan Nasir',      initials: 'AN', color: '#27AE60', photo: '/images/Arslan.jpg' },
